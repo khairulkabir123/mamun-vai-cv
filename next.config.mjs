@@ -4,7 +4,7 @@ const nextConfig = {
   images: {
     unoptimized: true,
   },
-  basePath: '/mamun-vai-cv',
+  basePath: '/portfolio',
 };
 
 export default nextConfig;
