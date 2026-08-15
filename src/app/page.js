@@ -9,7 +9,7 @@ export default function CV() {
           <div className="profile-section">
             <div className="profile-img-container">
               <Image 
-                src="/profile.png" 
+                src="/Portfolio_123-/profile.png" 
                 alt="Md. Al Mamun" 
                 width={160} 
                 height={160}
